@@ -1,0 +1,3 @@
+model,accuracy
+TF-IDF + Logistic Regression (25k train / 25k test),0.88312
+"BERT (10k train / 3k eval, 3 epochs)",0.896

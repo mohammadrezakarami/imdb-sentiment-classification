@@ -1,0 +1,5 @@
+{
+    "model_name": "BERT (10k train / 3k eval, 3 epochs)",
+    "accuracy": 0.896,
+    "improvement_over_baseline": 0.012880000000000003
+}

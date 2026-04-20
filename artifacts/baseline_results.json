@@ -1,0 +1,5 @@
+{
+    "model_name": "TF-IDF + Logistic Regression (full train/test, unigram+bigram)",
+    "accuracy": 0.88312,
+    "notes": "IMDb sentiment analysis baseline with stop_words='english', max_features=30000, ngram_range=(1,2)"
+}
